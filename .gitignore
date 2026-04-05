@@ -1,0 +1,8 @@
+node_modules/
+*.js.map
+package-lock.json
+pnpm-lock.yaml
+pnpm-workspace.yaml
+apps/
+packages/
+turbo.json

@@ -1,0 +1,25 @@
+{
+  "name": "recoding-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "dev:web": "turbo dev --filter=web",
+    "dev:server": "turbo dev --filter=server",
+    "check-types": "turbo check-types",
+    "db:push": "turbo db:push --filter=server",
+    "db:generate": "turbo db:generate --filter=server",
+    "db:migrate": "turbo db:migrate --filter=server",
+    "db:studio": "turbo db:studio --filter=server"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "turbo": "^2.9.3"
+  }
+}
